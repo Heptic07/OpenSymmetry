@@ -1,0 +1,45 @@
+:focus-visible {
+  outline: 3px solid #39734a !important;
+  outline-offset: 3px;
+}
+
+.sidebar :focus-visible {
+  outline-color: #b7e34a !important;
+}
+
+.eyebrow:not(.light), .stat-label, .stat-card strong small,
+.trend, .trend.positive, .muscle-row span, .session-art span, .exercise-preview span,
+.exercise-preview small, .empty-state p, .history-count, .history-date span,
+.history-info small, .history-badge, .progress-stat span, .bar-row span,
+.trend-column span, .record-row strong, .muted-copy, .range-switcher button,
+.setting-row span, .settings-message, .set-head, .exercise-title p,
+.queue-item > span, .queue-item small {
+  color: #505c55;
+}
+
+.nav-item, .complete-set, .add-exercise select {
+  min-height: 44px;
+}
+
+@media (max-width: 560px) {
+  .nav-item {
+    padding-inline: 12px;
+  }
+
+  .set-panel {
+    min-width: 0;
+    padding-inline: 12px;
+  }
+
+  .set-row input {
+    min-width: 0;
+  }
+
+  .setting-row {
+    flex-wrap: wrap;
+  }
+
+  .setting-row > div:nth-child(2) {
+    min-width: 100px;
+  }
+}
