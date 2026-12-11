@@ -1,5 +1,7 @@
 # OpenSymmetry
 
+[Open the live app](https://heptic07.github.io/OpenSymmetry/)
+
 An open-source, subscription-free workout and muscle-training tracker inspired by the interaction patterns of modern gym log apps.
 
 ## Current status
